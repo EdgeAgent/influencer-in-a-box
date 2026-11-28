@@ -72,3 +72,9 @@ Demo complete: 1 posted through the gate, 3 guards fired, 0 bypasses. (exit 0)
   the backup-on-finish state; push queues for the next repo-creation moment.
 - Suggested remote name: `influencer-in-a-box` under the same account as
   agent-company-os, public, MIT.
+
+## Visual identity — 2026-11-28
+- Hypothesis: a cinematic banner + a minimal gate/persona icon at the Company OS standard makes the repo read as a finished product, not a code dump — Kevin's standing bar (flat template art rejected 2026-11-28).
+- Built: assets/banner.png (1600px wide, persona in a spotlight facing a doorway of golden light, navy + gold, no baked-in text), assets/icon.png (gold persona silhouette inside a glowing gate arch on navy), assets/social-preview.png (1200×630 center crop of the banner).
+- QC: both images viewed by eye before wiring — no garbled text (none present), no broken anatomy, palette matches the Edge brand family. KEEP.
+- Wiring: banner centered at the top of README.md, icon right-aligned beside the title, same layout pattern as agent-company-os.

@@ -1,4 +1,8 @@
+<p align="center"><img src="assets/banner.png" alt="Influencer in a Box — one persona, one gate" width="100%"></p>
+
 # Influencer in a Box
+
+<img align="right" src="assets/icon.png" alt="Influencer in a Box icon" width="110">
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![Tests](https://img.shields.io/badge/tests-25%20passing-brightgreen)
