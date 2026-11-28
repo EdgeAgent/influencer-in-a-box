@@ -5,7 +5,7 @@
 <img align="right" src="assets/icon.png" alt="Influencer in a Box icon" width="110">
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
-![Tests](https://img.shields.io/badge/tests-25%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-29%20passing-brightgreen)
 ![Dependencies](https://img.shields.io/badge/dependencies-stdlib%20only-green)
 ![QC Gate](https://img.shields.io/badge/QC%20%2B%20approval%20gate-enforced%20in%20code-red)
 ![License](https://img.shields.io/badge/license-MIT-lightgrey)
@@ -36,6 +36,20 @@ Every candidate moves through one state machine (`influencer_in_a_box/qc_gate.py
 - **Rate-safe scheduler** (`influencer_in_a_box/scheduler.py`) — 7-day pillar rotation (gym / life / gym / life / gym / style / cozy in the example config) plus a pacing guard: default max 1 post/day, configurable ceiling 3/day, and any schedule above the cap is **refused**, not warned about.
 - **Caption builder** (`influencer_in_a_box/captions.py`) — hook + body + hashtag set from pillar templates, with the virtual-creator disclosure line in every caption — and every caption runs through the claims linter before it is returned.
 - **Platform rules, written down** (`docs/platform-rules.md`) — AI labeling always on, disclosure to audiences/sponsors/buyers, why mass automation gets flagged and banned, and human-in-the-loop posting via official routes only. Influencer in a Box deliberately ships **no auto-poster**.
+
+## Dashboard
+
+The farm version of this play had a dashboard too — hundreds of personas, thousands of posts, revenue screenshots. This one shows the opposite numbers: one persona, every candidate's state, who approved what, what got quarantined and why, and the pacing cap that cannot be exceeded.
+
+`influencer_in_a_box/dashboard.py` renders a single self-contained HTML page from the **live** gate and scheduler state — pipeline board (draft → QC passed → approved → posted), the week's pillar rotation, the posted log with named approvers, and the quarantine list with reasons. No server, no framework.
+
+<p align="center"><img src="assets/dashboard.png" alt="Influencer in a Box dashboard — pipeline, pacing cap, posted log and quarantine, rendered from live gate state" width="100%"></p>
+
+See it live: **[examples/dashboard.html](examples/dashboard.html)** — regenerate it from a demo run of the gate any time:
+
+```bash
+python examples/build_dashboard.py
+```
 
 ## Architecture
 

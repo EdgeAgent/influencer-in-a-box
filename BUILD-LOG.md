@@ -78,3 +78,9 @@ Demo complete: 1 posted through the gate, 3 guards fired, 0 bypasses. (exit 0)
 - Built: assets/banner.png (1600px wide, persona in a spotlight facing a doorway of golden light, navy + gold, no baked-in text), assets/icon.png (gold persona silhouette inside a glowing gate arch on navy), assets/social-preview.png (1200×630 center crop of the banner).
 - QC: both images viewed by eye before wiring — no garbled text (none present), no broken anatomy, palette matches the Edge brand family. KEEP.
 - Wiring: banner centered at the top of README.md, icon right-aligned beside the title, same layout pattern as agent-company-os.
+
+## Dashboard — 2026-11-28
+- Kevin's ask: "make it like a dashboard — like he had it" (the farm play's control panel), rebuilt our way.
+- Built: influencer_in_a_box/dashboard.py renders one self-contained HTML page from LIVE QCGate + Scheduler state — stat cards (posted / approved / in pipeline / quarantined / hard pacing cap), pipeline board by status, 7-day pillar rotation, posted log with named approvers, quarantine list with reasons. All user text HTML-escaped (tested with a script-tag caption). Navy + gold styling on the repo's own banner/icon art.
+- Demo: examples/build_dashboard.py runs a demo gate (1 posted, 1 approved, 1 QC-passed, 1 draft, 1 quarantined on a 3-arm frame) and writes examples/dashboard.html; README links it in the new Dashboard section.
+- Tests: 29 passed (4 new dashboard tests: counts, escaping, quarantine/posted-log content, week rotation). KEEP.
