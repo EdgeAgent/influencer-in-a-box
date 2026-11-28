@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
+# Persona working files are private — bibles you fill in, anchors, and
+# candidate images for a real persona do not belong in a public repo.
+persona/private/
+images/
+state.json
+*.jsonl
